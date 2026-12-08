@@ -71,9 +71,11 @@ Twenty-five years in regulated healthcare IT taught me what breaks at scale. The
 **Badges:** Xano · Claude API · n8n · Pinecone · RAG
 
 ### Card 2 — FlexIT
-**Role line:** Founder · Active
+**Role line:** Co-founder
 
-Enterprise IT wisdom meets AI-era building. Advisory work for health and life-sciences ventures facing post-merger tech integration, AI readiness in regulated environments, compliance architecture (GDPR, MDR, ISO), and interim technical leadership through transitions. Also where I publish Field Notes — what I'm learning building with AI as a non-traditional developer.
+Julia built the Women's Health 2040 platform so that the work on the Nordic Charter would be useful on an ordinary working day. The software behind it became FlexIT's intelligence engine, and I'm its technical architect: I make it production software and run its infrastructure. Women's Health 2040 runs on it as our philanthropic contribution, free to read, and FlexIT pays for its hosting and software.
+
+Alongside the engine: advisory work for health and life-sciences ventures facing post-merger tech integration, AI readiness in regulated environments, compliance architecture (GDPR, MDR, ISO), and interim technical leadership through transitions. Also where I publish Field Notes — what I'm learning building with AI as a non-traditional developer.
 
 **Badges:** Consulting · Advisory · GDPR · MDR · ISO · Field Notes
 

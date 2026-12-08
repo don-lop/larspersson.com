@@ -4,7 +4,7 @@
 
 ## About
 
-Technical co-founder of [Scita Health](https://scita.health), founder of [FlexIT](https://flexit.tech), and founder/brewer of [Green Frog Brewery](https://greenfrog.beer). 25+ years in healthcare IT — post-merger integration, compliance architecture (GDPR, MDR, ISO), sovereign health data infrastructure (EUDI Wallet).
+Technical co-founder of [Scita Health](https://scita.health), co-founder of [FlexIT](https://flexit.tech), and founder/brewer of [Green Frog Brewery](https://greenfrog.beer). 25+ years in healthcare IT — post-merger integration, compliance architecture (GDPR, MDR, ISO), sovereign health data infrastructure (EUDI Wallet).
 
 Volunteer driver with [Blågula Bilen](https://blagulabilen.se) — delivering vehicles and supplies to Ukraine since February 2022.
 
