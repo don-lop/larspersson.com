@@ -1,0 +1,18 @@
+<!-- Vercel Web Analytics: cookieless page views. beforeSend runs before anything leaves the browser
+     and removes the query string, the #fragment and any id-like path segment (8+ hex characters,
+     a UUID, or 4+ digits). The script and its reports stay on this domain (/_vercel/insights). -->
+<script>
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+  window.va('beforeSend', function (event) {
+    var id = /^(?:[0-9a-f]{8,}|[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}|\d{4,})$/i;
+    try {
+      var u = new URL(event.url, window.location.origin);
+      var path = u.pathname.split('/').map(function (s) { return id.test(s) ? '[id]' : s; }).join('/') || '/';
+      event.url = (/^https?:\/\//i.test(event.url) ? u.origin : '') + path;
+    } catch (e) {
+      event.url = '/';
+    }
+    return event;
+  });
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
