@@ -1,8 +1,8 @@
 # Lars Persson
 
-> Technical co-founder of Scita Health (precision prevention platform for women in perimenopause and menopause). Founder of FlexIT (advisory practice for compliant, AI-era enterprise IT). Founder and brewer at Green Frog Brewery (small-batch craft brewery in Trelleborg, Sweden). 25+ years in healthcare IT — post-merger integration, compliance architecture, sovereign health data infrastructure.
+> Technical co-founder of Scita Health (precision prevention platform for women in perimenopause and menopause). Co-founder of FlexIT and technical architect of its intelligence engine, alongside advisory work for compliant, AI-era enterprise IT. Founder and brewer at Green Frog Brewery (small-batch craft brewery in Trelleborg, Sweden). 25+ years in healthcare IT — post-merger integration, compliance architecture, sovereign health data infrastructure.
 
-Lars Persson is a Copenhagen- and Trelleborg-based technical co-founder and compliance practitioner. He builds the infrastructure and frameworks (MDR, EUDI Wallet, GDPR, ISO) that keep regulated systems explainable, governable, and auditable. Since February 2022 he has also been an active volunteer driver with Blågula Bilen, delivering vehicles and supplies to Ukraine.
+Lars-Olov (Lars) Persson is a Copenhagen- and Trelleborg-based technical co-founder and compliance practitioner. He builds the infrastructure and frameworks (MDR, EUDI Wallet, GDPR, ISO) that keep regulated systems explainable, governable, and auditable. Since February 2022 he has also been an active volunteer driver with Blågula Bilen, delivering vehicles and supplies to Ukraine.
 
 ## About
 
@@ -11,7 +11,7 @@ Lars Persson is a Copenhagen- and Trelleborg-based technical co-founder and comp
 ## Current ventures
 
 - [Scita Health](https://scita.health): Technical co-founder and founding architect (Jul 2024 – Present). AI-powered precision prevention platform for women navigating perimenopause and menopause. Composable stack — Xano, Pinecone, n8n, Claude API — wrapped in enterprise-scale compliance frameworks (MDR, EUDI Wallet, AI Sandbox).
-- [FlexIT](https://flexit.tech): Founder. Advisory work for health and life sciences ventures facing post-merger tech integration, AI readiness in regulated environments, compliance architecture (GDPR, MDR, ISO), and interim technical leadership. Also publishes Field Notes on building with AI as a non-traditional developer.
+- [FlexIT](https://flexit.tech): Co-founder. Technical architect of FlexIT's intelligence engine, which began as the software behind the Women's Health 2040 platform that Julia Persson built; he makes it production software and runs its infrastructure. Women's Health 2040 runs on it as a philanthropic contribution, free to read, and FlexIT pays for its hosting and software. Alongside the engine: advisory work for health and life sciences ventures facing post-merger tech integration, AI readiness in regulated environments, compliance architecture (GDPR, MDR, ISO), and interim technical leadership. Also publishes Field Notes on building with AI as a non-traditional developer.
 - [Green Frog Brewery](https://greenfrog.beer): Founder and brewer, Trelleborg, Sweden. Small-batch craft brewery — 13 varieties hand-brewed in 23-liter batches on Grainfather equipment, including an unusual low- and non-alcoholic line.
 
 ## Where I Stand
